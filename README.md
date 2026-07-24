@@ -1,14 +1,16 @@
-# Sales Dashboard
+# InsightIQ
 
 A full-stack MERN application for managing and visualizing sales data with Excel integration.
 
 ## How to Run the Project
 
 ### Prerequisites
+
 - Node.js (v14 or higher)
 - MongoDB (running locally or connection URI)
 
 ### Backend Setup
+
 ```bash
 cd server-side
 npm install
@@ -20,6 +22,7 @@ node server.js
 ```
 
 ### Frontend Setup
+
 ```bash
 cd client-side
 npm install
@@ -27,17 +30,20 @@ npm run dev
 ```
 
 The application will run on:
+
 - Frontend: `http://localhost:5173`
 - Backend: `http://localhost:5000`
 
 ## Features Implemented
 
 ### Authentication
+
 - User registration and login with JWT
 - Remember Me functionality (saves email)
 - Secure logout with confirmation dialog
 
 ### Sales Management
+
 - Create, Read, Update, Delete (CRUD) operations for sales records
 - Dynamic filtering by:
   - Category
@@ -47,11 +53,13 @@ The application will run on:
 - Delete confirmation dialogs
 
 ### Excel Integration
+
 - Download Excel template with pre-defined columns
 - Bulk upload sales data from Excel files
 - Data validation during upload
 
 ### Dashboard & Analytics
+
 - Real-time statistics:
   - Total Revenue
   - Total Sales Count
@@ -63,6 +71,7 @@ The application will run on:
 - Quick action shortcuts
 
 ### UI/UX Features
+
 - Modern navy/cobalt color theme
 - Glass morphism effects and smooth animations
 - Responsive design (mobile-friendly)
@@ -73,6 +82,7 @@ The application will run on:
 ## Tech Stack
 
 ### Frontend
+
 - **React** 19.2.0 - UI library
 - **Vite** 7.2.2 - Build tool & dev server
 - **React Router DOM** 7.9.6 - Client-side routing
@@ -84,6 +94,7 @@ The application will run on:
 - **Autoprefixer** 10.4.22 - CSS vendor prefixes
 
 ### Backend
+
 - **Node.js** with **Express** 5.1.0 - Web framework
 - **MongoDB** with **Mongoose** 8.19.4 - Database & ODM
 - **JWT** (jsonwebtoken 9.0.2) - Authentication tokens

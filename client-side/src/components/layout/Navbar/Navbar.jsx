@@ -2,10 +2,10 @@
  * Top Navigation Bar
  */
 
-import { Link } from 'react-router-dom';
-import { useAuth } from '../../../hooks/useAuth';
-import { useState } from 'react';
-import ConfirmDialog from '../../common/ConfirmDialog/ConfirmDialog';
+import { Link } from "react-router-dom";
+import { useAuth } from "../../../hooks/useAuth";
+import { useState } from "react";
+import ConfirmDialog from "../../common/ConfirmDialog/ConfirmDialog";
 
 const Navbar = () => {
   const { user, logout } = useAuth();
@@ -13,10 +13,12 @@ const Navbar = () => {
   const [showLogoutConfirm, setShowLogoutConfirm] = useState(false);
 
   const getInitials = (name) => {
-    if (!name) return 'U';
-    const parts = name.split(' ');
+    if (!name) return "U";
+    const parts = name.split(" ");
     if (parts.length === 1) return parts[0].charAt(0).toUpperCase();
-    return (parts[0].charAt(0) + parts[parts.length - 1].charAt(0)).toUpperCase();
+    return (
+      parts[0].charAt(0) + parts[parts.length - 1].charAt(0)
+    ).toUpperCase();
   };
 
   const handleLogoutClick = () => {
@@ -44,7 +46,7 @@ const Navbar = () => {
                 <span className="text-white font-bold text-xl">SD</span>
               </div>
               <span className="ml-3 text-xl font-bold text-gradient-navy">
-                Sales Dashboard
+                InsightIQ
               </span>
             </Link>
           </div>
@@ -61,17 +63,19 @@ const Navbar = () => {
                 <div className="w-10 h-10 bg-navy text-white rounded-full flex items-center justify-center font-semibold">
                   {getInitials(user?.name)}
                 </div>
-                
+
                 {/* User info */}
                 <div className="hidden md:block text-left">
-                  <p className="text-sm font-medium text-gray-900">{user?.name}</p>
+                  <p className="text-sm font-medium text-gray-900">
+                    {user?.name}
+                  </p>
                   <p className="text-xs text-gray-600">{user?.email}</p>
                 </div>
-                
+
                 {/* Dropdown icon */}
                 <svg
                   className={`w-5 h-5 text-gray-600 transition-transform ${
-                    isDropdownOpen ? 'rotate-180' : ''
+                    isDropdownOpen ? "rotate-180" : ""
                   }`}
                   fill="none"
                   stroke="currentColor"
@@ -94,17 +98,21 @@ const Navbar = () => {
                     className="fixed inset-0 z-10"
                     onClick={() => setIsDropdownOpen(false)}
                   />
-                  
+
                   {/* Menu */}
                   <div className="absolute right-0 mt-2 w-56 bg-white rounded-lg shadow-lg border border-gray-200 py-2 z-20 animate-slide-in">
                     <div className="px-4 py-3 border-b border-gray-200">
-                      <p className="text-sm font-medium text-gray-900">{user?.name}</p>
-                      <p className="text-sm text-gray-600 truncate">{user?.email}</p>
+                      <p className="text-sm font-medium text-gray-900">
+                        {user?.name}
+                      </p>
+                      <p className="text-sm text-gray-600 truncate">
+                        {user?.email}
+                      </p>
                       <span className="inline-block mt-1 px-2 py-1 text-xs font-medium rounded-full bg-navy/10 text-navy">
-                        {user?.role || 'Admin'}
+                        {user?.role || "Admin"}
                       </span>
                     </div>
-                    
+
                     <button
                       onClick={handleLogoutClick}
                       className="w-full text-left px-4 py-2 text-sm text-red-600 hover:bg-red-50 transition-colors flex items-center gap-2"

@@ -2,15 +2,15 @@
  * Side Navigation
  */
 
-import { Link, useLocation } from 'react-router-dom';
-import { ROUTES } from '../../../utils/constants';
+import { Link, useLocation } from "react-router-dom";
+import { ROUTES } from "../../../utils/constants";
 
 const Sidebar = () => {
   const location = useLocation();
 
   const menuItems = [
     {
-      name: 'Dashboard',
+      name: "Dashboard",
       path: ROUTES.DASHBOARD,
       icon: (
         <svg
@@ -29,7 +29,7 @@ const Sidebar = () => {
       ),
     },
     {
-      name: 'Sales',
+      name: "Sales",
       path: ROUTES.SALES,
       icon: (
         <svg
@@ -48,7 +48,7 @@ const Sidebar = () => {
       ),
     },
     {
-      name: 'Upload Excel',
+      name: "Upload Excel",
       path: ROUTES.UPLOAD,
       icon: (
         <svg
@@ -83,8 +83,8 @@ const Sidebar = () => {
               flex items-center gap-3 px-4 py-3 rounded-lg transition-all duration-200
               ${
                 isActive(item.path)
-                  ? 'bg-white text-navy shadow-lg scale-105'
-                  : 'text-white/80 hover:bg-white/10 hover:text-white'
+                  ? "bg-white text-navy shadow-lg scale-105"
+                  : "text-white/80 hover:bg-white/10 hover:text-white"
               }
             `}
           >
@@ -97,7 +97,7 @@ const Sidebar = () => {
       {/* Sidebar footer */}
       <div className="absolute bottom-0 left-0 right-0 p-4 border-t border-white/20 bg-navy-dark">
         <div className="text-center text-sm text-white/70">
-          <p className="font-medium text-white">Sales Dashboard v1.0</p>
+          <p className="font-medium text-white">InsightIQ v1.0</p>
           <p className="text-xs mt-1">© 2025 All rights reserved</p>
         </div>
       </div>
